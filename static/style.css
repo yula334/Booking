@@ -1,0 +1,85 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    background-color: rgb(218, 209, 231);
+    color: rgb(25, 19, 30);
+}
+
+header{
+    background-color: rgb(189, 150, 222);
+    color: rgb(59, 13, 101);
+    padding: 15px 0;
+    border-radius: 15px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px
+}
+
+nav a{
+    color: rgb(61, 19, 85);
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: bold;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin-left: 28px;
+}
+
+nav ul li a:hover{
+    color: rgb(28, 6, 40);
+}
+
+main{
+    max-width: 1200px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+h2{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+form{
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+label{
+    display: block;
+    margin-bottom: 10px;
+    color: rgb(61, 19, 85);;
+}
+
+input[type="number"], input[type="date"]{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px, solid, #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+}
+
+button[type="submit"]{
+    background-color: #fff0fc;
+    color: rgb(28, 6, 40);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 15px;
+    cursor: pointer;
+}
+
+button[type="submit"]:hover{
+    background-color: #f2e2ff;
+}

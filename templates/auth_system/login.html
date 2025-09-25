@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>Вход в акаунт</h2>
+    <form method="post" action="{% url 'login' %}">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button type="submit">Зайти</button>
+    </form>
+    <p>Если у вас нету аккаунта, пожалуйста <a href="{% url 'register' %}"> зарегестрируйтесь</a></p>
+{% endblock %}

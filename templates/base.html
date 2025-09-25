@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BookingApp</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="{% url 'main_page' %}">BookingApp</a>
+            <ul>
+                <li><a href="{% url 'main_page' %}">Найти номер</a></li>
+                <li><a href="{% url 'room_list' %}">Все номера</a></li>
+                <li><a href="{% url 'about' %}">Про нас</a></li>
+                {% if user.is_authenticated %}
+                <li><a href="{% url 'booking_history' %}">Забранированы мною</a></li>
+                {% endif %}
+                <li>
+                    {% if user.is_authenticated %}
+                    <a href="{% url 'logout' %}">Выйти ({{ user.username }})</a>
+                    {% else %}
+                    <a href="{% url 'login' %}">Зайти</a>
+                    {% endif %}
+                </li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        {% block content %}
+
+        {% endblock %}
+    </main>
+    <footer>
+
+    </footer>
+    
+</body>
+</html>

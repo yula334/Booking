@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+{% block content %}
+
+    <h2>Бронирование</h2>
+    <img scr="{{ room.image.url }}">
+    <h3>комната№{{ room.number }} - {{ room.category }}</h2>
+    <p>Месяц: {{ room.capacity }}</p>
+    <p>{{ room.description }}</p>
+    <p>Цена: {{ room.price }} грн</p>
+
+    <form method="post" action="{% url 'booking' %}">
+        {% csrf_token %}
+        <input type="date" name="start_date" value="{{ start_date }}" required>
+        <input type="date" name="end_date" value="{{ end_date }}" required>
+        <input type="hidden" name="room_id" value="{{ room.id }}">
+        <button type="submit">Забронировать</button>
+    </form>
+
+{% endblock %}

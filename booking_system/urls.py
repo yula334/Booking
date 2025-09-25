@@ -21,4 +21,6 @@ from booking_system import settings
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    path('', include('booking_app.urls')),
+    path('', include('auth_system.urls')),
 ] + static(settings.MEDIA_URL, document_root=settings.MEDIA_URL)

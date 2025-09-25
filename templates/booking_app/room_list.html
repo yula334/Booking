@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+{% block content %}
+
+    <h2>Наши номера</h2>
+    {% for room in rooms %}
+        <img src="{{ room.image.url }}">
+        <h3>{{ room.number }} - {{ room.category.title }}</h3>
+        <p>Мест: {{ room.capacity }}</p>
+        <p>{{ room.description }}</p>
+        <p>Цена: {{ room.price}} грн</p>
+        <p><a href="#">Забронировать</a></p>
+        <hr>
+    {% endfor %}
+{% endblock %}

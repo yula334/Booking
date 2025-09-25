@@ -1,0 +1,7 @@
+{% extends 'base.html' %}
+{% block content %}
+    <h2>Бронирование успешно созданно</h2>
+    <p>Номер: {{ booking.room.number }} - {{ booking.room.category }}</p>
+    <p>Дата: {{ booking.start_time }} - {{ booking.end_time}}</p>
+    <p><a href="{% url 'main_page' %}"> Вернуться на главную </a></p>
+{% endblock %}
